@@ -6,6 +6,8 @@ CNMDR3G 大概是一个 [Monad.Reader](https://themonadreader.wordpress.com/) �
 
 初步计划是以一两周为一个周期,选择几篇Monad.Reader中大部分人最感兴趣的文章,共同阅读和讨论.
 
+目前讨论话题暂定Issue 23相关,欢迎[参与讨论](https://github.com/CNMDR3G/CNMDR3G/issues/1).
+
 原计划是使用邮件列表,不过后来想想或许在github里讨论最为方便:
 
 * 对于想讨论的话题,直接发在issue里,感兴趣的同学可以订阅对应的issue
