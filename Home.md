@@ -19,7 +19,7 @@ CNMDR3G 大概是一个 [Monad.Reader](https://themonadreader.wordpress.com/) �
 各种通知和讨论将以issue和pull request的方式进行,
 因此通过[watch](https://help.github.com/articles/watching-repositories/)本repo的方式就可以参与.
 
-此外我们使用freenode上的 `#haskell-cn` 频道进行日常的讨论和交流.
+此外我们使用freenode上的 `#haskell-cn` 频道进行日常的讨论和交流(小组线上讨论同样使用这个频道).
 
 如果没有安装IRC也没有问题,在这里分享一个网页版客户端: [link](http://webchat.freenode.net/)
 
