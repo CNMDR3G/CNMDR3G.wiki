@@ -29,7 +29,7 @@ Nickname随意,Channels填`#haskell-cn`,其他的不用勾.
 
 ## 目前状态
 
-請參見 [README.md] 和 [issues](https://github.com/CNMDR3G/CNMDR3G/issues)
+請參見 [README](https://github.com/CNMDR3G/CNMDR3G) 和 [issues](https://github.com/CNMDR3G/CNMDR3G/issues)
 
 ## 杂项
 
