@@ -29,6 +29,8 @@ Nickname随意,Channels填`#haskell-cn`,其他的不用勾.
 
 ## 目前状态
 
+(注:这部分内容已经过时,目前正在进行MFlow的阅读与讨论)
+
 目前小组正在阅读 [The Monad.Reader Issue 23](https://themonadreader.wordpress.com/2014/04/23/issue-23/)中的FizzBuzz (第一篇)
 
 接下来的阅读计划是:
