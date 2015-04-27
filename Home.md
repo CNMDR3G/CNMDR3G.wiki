@@ -29,22 +29,11 @@ Nickname随意,Channels填`#haskell-cn`,其他的不用勾.
 
 ## 目前状态
 
-(注:这部分内容已经过时,目前正在进行MFlow的阅读与讨论)
-
-目前小组正在阅读 [The Monad.Reader Issue 23](https://themonadreader.wordpress.com/2014/04/23/issue-23/)中的FizzBuzz (第一篇)
-
-接下来的阅读计划是:
-
-* Practical Type System Benefits
-* Supercompilation
-* MFlow (因为票数不多,所以看情况决定是否阅读)
-
-[关于Issue 23话题选择的讨论](https://github.com/CNMDR3G/CNMDR3G/issues/1)已经结束.
+請參見 [README.md] 和 [issues](https://github.com/CNMDR3G/CNMDR3G/issues)
 
 ## 杂项
 
 原计划是使用邮件列表,不过后来想想或许在github里讨论最为方便:
-
 
 * 对于想讨论的话题,直接发在issue里,感兴趣的同学可以订阅对应的issue
 * 暂时只使用wiki和issue部分的功能,不过如果有代码想分享给大家可以通过pull request进来
